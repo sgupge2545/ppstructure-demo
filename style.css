@@ -1,0 +1,14 @@
+/* テーブルのスタイル */
+
+/* テーブル全体のスタイル */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+/* テーブルセルの枠線 */
+td,
+th {
+  border: 1px solid #333;
+  padding: 8px;
+}
